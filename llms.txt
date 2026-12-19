@@ -57,6 +57,10 @@ Use this file as a navigation map. Prefer markdown files directly instead of ren
 
 - [llms-sitemap skill](.codex/skills/llms-sitemap/SKILL.md): .codex/skills/llms-sitemap/SKILL.md
 
+## Projects
+
+- [Start here: Brainstorm your project](Projects/00-start-brainstorm-projects.md): Projects/00-start-brainstorm-projects.md
+
 ## Optional
 
 - [Complete markdown corpus](llms-full.txt): Full text export of markdown files for offline ingest.
