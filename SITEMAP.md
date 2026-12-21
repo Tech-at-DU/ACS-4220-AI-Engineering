@@ -42,6 +42,10 @@
 - [What Do You Even Do All Day?](Lessons/what-do-you-even-do-all-day.md)
 - [Words Before Code](Lessons/words-before-code.md)
 
+## Projects
+
+- [Start here: Brainstorm your project](Projects/00-start-brainstorm-projects.md)
+
 ## Root
 
 - [ACS 4220: AI Engineering — Project Instructions](AGENTS.md)
